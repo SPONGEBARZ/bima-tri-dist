@@ -33,3 +33,17 @@ pkg install -y git && git clone https://github.com/SPONGEBARZ/bima-tri-dist.git 
 ## Update Versi Terbaru
 
 Jalankan ulang perintah install 1 baris di atas. Sesi login dan lisensi di `~/.bima_tri/` tidak akan terhapus.
+
+## Troubleshooting Tampilan
+
+Kalau tampilan terpotong atau kolom berantakan di HP kamu, set lebar manual:
+
+```bash
+BIMA_WIDTH=46 bima
+```
+
+Untuk memaksa karakter sederhana tanpa box drawing:
+
+```bash
+bima --ascii
+```
